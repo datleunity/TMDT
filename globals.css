@@ -1,0 +1,138 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Noto Serif Telugu-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Noto Serif Telugu-Bold";
+  src: local("Noto Serif Telugu-Bold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Noto Serif Telugu-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Noto Serif Telugu-Regular";
+  src: local("Noto Serif Telugu-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Noto Serif Telugu-Light", "weight": "300", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Noto Serif Telugu-Light";
+  src: local("Noto Serif Telugu-Light");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Noto Serif Telugu-Medium", "weight": "500", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Noto Serif Telugu-Medium";
+  src: local("Noto Serif Telugu-Medium");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Noto Serif Telugu-Black", "weight": "900", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Noto Serif Telugu-Black";
+  src: local("Noto Serif Telugu-Black");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Playpen Sans-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Playpen Sans-Regular";
+  src: local("Playpen Sans-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-Regular";
+  src: local("Inter-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-BoldItalic", "weight": "700", "style": "italic", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-BoldItalic";
+  src: local("Inter-BoldItalic");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-ExtraBold", "weight": "800", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-ExtraBold";
+  src: local("Inter-ExtraBold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Annapurna SIL-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Annapurna SIL-Bold";
+  src: local("Annapurna SIL-Bold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Noto Serif Telugu-SemiBold", "weight": "600", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Noto Serif Telugu-SemiBold";
+  src: local("Noto Serif Telugu-SemiBold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-SemiBold", "weight": "600", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-SemiBold";
+  src: local("Inter-SemiBold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-Medium", "weight": "500", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-Medium";
+  src: local("Inter-Medium");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-Bold";
+  src: local("Inter-Bold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-ExtraBold Italic", "weight": "800", "style": "italic", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-ExtraBold Italic";
+  src: local("Inter-ExtraBold Italic");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-MediumItalic", "weight": "500", "style": "italic", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-MediumItalic";
+  src: local("Inter-MediumItalic");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Source Serif Pro-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Source Serif Pro-Regular";
+  src: local("Source Serif Pro-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Spectral SC-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Spectral SC-Regular";
+  src: local("Spectral SC-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Source Serif Pro-SemiBold", "weight": "600", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Source Serif Pro-SemiBold";
+  src: local("Source Serif Pro-SemiBold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Noto Serif Telugu-ExtraBold", "weight": "800", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Noto Serif Telugu-ExtraBold";
+  src: local("Noto Serif Telugu-ExtraBold");
+}
